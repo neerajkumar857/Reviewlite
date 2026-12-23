@@ -1,0 +1,27 @@
+{
+  "name": "reviewlite",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/cli.ts review --demo --web",
+    "review": "node src/cli.ts review",
+    "test": "node --test test/*.test.ts",
+    "build": "tsc",
+    "prepack": "tsc"
+  },
+  "bin": {
+    "reviewlite": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.18.0"
+  }
+}

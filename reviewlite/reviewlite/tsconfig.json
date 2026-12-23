@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"es2023","module":"nodenext","types":["node"],"rootDir":"src","outDir":"dist","rewriteRelativeImportExtensions":true,"skipLibCheck":true,"strict":false},"include":["src"]}

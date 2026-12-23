@@ -1,0 +1,9 @@
+{
+  "concurrency": 4,
+  "maxChars": 12000,
+  "models": {
+    "fast":    { "base_url": "https://YOUR-PROVIDER/v1", "model": "SMALL-MODEL",  "key_env": "FAST_API_KEY" },
+    "review":  { "base_url": "https://YOUR-PROVIDER/v1", "model": "STRONG-MODEL", "key_env": "REVIEW_API_KEY" },
+    "summary": { "base_url": "https://YOUR-PROVIDER/v1", "model": "SMALL-MODEL",  "key_env": "SUMMARY_API_KEY" }
+  }
+}
